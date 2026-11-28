@@ -1,135 +1,138 @@
-# Atelier Pizza 🍕
+# Atelier Pizza
 
-**Your homemade pizza, from dough to oven, step by step.**
+**Ta pizza maison, de la pâte à la sortie du four, pas à pas.**
 
-👉 **Open the app: https://marcosandreszs.github.io/atelier-pizza/**
+👉 **Ouvrir l'appli : https://marcosandreszs.github.io/atelier-pizza/**
 
-[English](#english) · [Français](#français) · [Español](#español) · [Italiano](#italiano) · [Português](#português) · [中文](#中文)
+Version actuelle : **015** (Pizza_MZ015)
 
----
-
-## English
-
-Atelier Pizza works out everything you need for great homemade pizza:
-
-- **Simple mode**: answer 4 questions (how many pizzas, when to eat, your oven, your toppings) and get only what you need, your schedule and baking. **Full mode** shows every setting.
-- dough, sauce and topping amounts for the number and size of your pizzas;
-- a step-by-step schedule, starting from the time you want to eat;
-- several methods: poolish, biga, express, long straight, cold ferment, sourdough, pan pizza, focaccia, gluten-free;
-- baking tailored to your oven (stone, steel, sheet pan);
-- cost, calories, shopping list and timers;
-- a recipe book you can save and share.
-
-**On a phone:** open the link, then “Add to Home Screen” (Safari on iPhone) or “Install app” (Chrome on Android). It opens full screen with its own icon and works offline once opened.
-
-**Languages:** opens in your device’s language (French, English, Spanish, Italian, Portuguese or Chinese).
-
-**Privacy:** no account, no data sent. Your recipes stay in your browser.
+Français · [English](#english) · [Español](#español) · [Italiano](#italiano) · [Português](#português) · [中文](#中文) · [Deutsch](#deutsch)
 
 ---
 
 ## Français
 
-Atelier Pizza calcule tout ce qu'il faut pour réussir sa pizza à la maison :
+Atelier Pizza calcule les quantités de ta pâte et construit ton rétroplanning à partir de l'heure où tu veux servir. Tu suis ensuite les étapes une à une, minuteurs compris.
 
-- **Mode simple** : 4 questions (combien de pizzas, quand manger, ton four, ta garniture), et seulement l'essentiel : ce qu'il te faut, ton horaire et la cuisson. Le **mode complet** montre tous les réglages.
-- les quantités de pâte, de sauce et de garniture, selon le nombre et la taille des pizzas ;
-- un horaire étape par étape, à partir de l'heure du repas ;
-- plusieurs méthodes : poolish, biga, pâte express, directe longue, au frigo, levain, en moule, focaccia, sans gluten ;
-- la cuisson selon ton four (pierre, acier, plaque) ;
-- le coût, les calories, la liste d'épicerie et des minuteurs ;
-- un carnet de recettes à sauvegarder et à partager.
+### Ce que fait l'appli
 
-**Sur téléphone :** ouvre le lien, puis « Sur l'écran d'accueil » (Safari sur iPhone) ou « Installer l'appli » (Chrome sur Android). L'appli s'ouvre en plein écran avec son icône et fonctionne sans connexion une fois ouverte.
+- **10 méthodes :** poolish, biga, directe, au frigo, levain, express, recette simple, pizza en moule, focaccia et sans gluten.
+- **Quantités :** farine, eau, sel, levure, huile, calculées pour ton nombre de pizzas et leur taille.
+- **Rétroplanning :** chaque étape avec son heure, les quantités à peser à gauche et des minuteurs.
+- **💡 Conseils :** méthode, recette, farine et support de cuisson recommandés selon tes choix.
+- **Farines par pays :** Canada, France, Espagne, Italie, États-Unis, Allemagne ; tu peux ajouter tes propres farines.
+- **Cuisson :** réglages pour four domestique, four à pizza ou grill.
+- **Garniture et coût de revient :** quantités de garniture et prix au kilo, au litre, au paquet ou à la bouteille.
+- **Carnet :** tes recettes, tes notes et une sauvegarde complète dans un fichier.
+- **7 langues :** français, anglais, espagnol, italien, portugais (Brésil), chinois simplifié et allemand.
 
-**Langues :** elle s'ouvre dans la langue de ton appareil (français, anglais, espagnol, italien, portugais ou chinois).
+### Installer l'appli sur ton téléphone
 
-**Confidentialité :** aucun compte, aucune donnée envoyée. Tes recettes restent dans ton navigateur.
+- **iPhone (Safari) :** bouton Partager, puis « Sur l'écran d'accueil ».
+- **Android (Chrome) :** menu ⋮, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+- Une fois ouverte, l'appli fonctionne aussi sans connexion.
+
+### Mettre à jour
+
+- Le bouton **« ⟳ Mise à jour »** (en haut de l'appli) vérifie s'il existe une nouvelle version et la charge.
+
+### Un problème, une idée ?
+
+- Ouvre un ticket dans l'onglet **Issues** de ce dépôt : « Signaler un problème » ou « Proposer une idée ».
+
+### Vie privée
+
+- L'appli ne collecte aucune donnée personnelle : tes recettes et réglages restent dans ton navigateur.
+- Comme tout site web, l'hébergeur (GitHub) voit l'adresse IP des visiteurs.
+- Le bouton « Mise à jour » lit seulement le petit fichier `version.json` de ce dépôt.
+
+### Licences
+
+- Code : licence MIT.
+- Textes et photos : CC BY 4.0, auteur Marco Zilveti.
 
 ---
+
+## English
+
+Atelier Pizza calculates your dough quantities and builds a backward schedule from the time you want to serve. Then you follow the steps one by one, with timers.
+
+- **10 methods:** poolish, biga, direct, cold (fridge), sourdough, express, simple recipe, pan pizza, focaccia and gluten-free.
+- **Schedule:** every step with its time, the quantities to weigh on the left, and timers.
+- **💡 Tips:** recommended method, recipe, flour and baking surface based on your choices.
+- **Flours by country** (Canada, France, Spain, Italy, United States, Germany), plus your own flours.
+- **Install:** on iPhone, Share then “Add to Home Screen”; on Android, menu ⋮ then “Install app”. Works offline once opened.
+- **Update:** the “⟳ Update” button checks for a new version.
+- **Privacy:** no personal data is collected; your recipes stay in your browser. GitHub, as the host, sees visitors' IP addresses.
+- **Licences:** code MIT; texts and photos CC BY 4.0, author Marco Zilveti.
+- **Problem or idea?** Open an issue in the **Issues** tab.
 
 ## Español
 
-Atelier Pizza calcula todo lo necesario para hacer una buena pizza en casa:
+Atelier Pizza calcula las cantidades de tu masa y arma una planificación inversa a partir de la hora en que quieres servir. Luego sigues los pasos uno a uno, con temporizadores.
 
-- **Modo sencillo**: 4 preguntas (cuántas pizzas, cuándo comer, tu horno, tu cobertura) y solo lo esencial: lo que necesitas, tu horario y la cocción. El **modo completo** muestra todos los ajustes.
-- las cantidades de masa, salsa y cobertura según el número y el tamaño de las pizzas;
-- una planificación paso a paso, a partir de la hora de la comida;
-- varios métodos: poolish, biga, masa exprés, directa larga, en nevera, masa madre, en molde, focaccia, sin gluten;
-- la cocción según tu horno (piedra, acero, bandeja);
-- el coste, las calorías, la lista de la compra y temporizadores;
-- un recetario para guardar y compartir.
-
-**En el móvil:** abre el enlace y luego «Añadir a pantalla de inicio» (Safari en iPhone) o «Instalar aplicación» (Chrome en Android). Se abre a pantalla completa con su icono y funciona sin conexión una vez abierta.
-
-**Idiomas:** se abre en el idioma de tu dispositivo (francés, inglés, español, italiano, portugués o chino).
-
-**Privacidad:** sin cuenta, sin envío de datos. Tus recetas se quedan en tu navegador.
-
----
+- **10 métodos:** poolish, biga, directa, en nevera, masa madre, exprés, receta sencilla, pizza en molde, focaccia y sin gluten.
+- **Planificación:** cada paso con su hora, las cantidades a pesar a la izquierda y temporizadores.
+- **💡 Consejos:** método, receta, harina y soporte de cocción recomendados según tus elecciones.
+- **Harinas por país** (Canadá, Francia, España, Italia, Estados Unidos, Alemania), y tus propias harinas.
+- **Instalar:** en iPhone, Compartir y luego «Añadir a pantalla de inicio»; en Android, menú ⋮ y luego «Instalar aplicación». Funciona sin conexión una vez abierta.
+- **Actualizar:** el botón «⟳ Actualizar» busca una versión nueva.
+- **Privacidad:** no se recoge ningún dato personal; tus recetas se quedan en tu navegador. GitHub, como alojamiento, ve la dirección IP de los visitantes.
+- **Licencias:** código MIT; textos y fotos CC BY 4.0, autor Marco Zilveti.
+- **¿Un problema, una idea?** Abre una incidencia en la pestaña **Issues**.
 
 ## Italiano
 
-Atelier Pizza calcola tutto ciò che serve per una buona pizza fatta in casa:
+Atelier Pizza calcola le quantità del tuo impasto e costruisce un programma a ritroso a partire dall'ora in cui vuoi servire. Poi segui i passaggi uno per uno, con i timer.
 
-- **Modalità semplice**: 4 domande (quante pizze, quando mangiare, il tuo forno, il tuo condimento) e solo l'essenziale: cosa ti serve, il programma e la cottura. La **modalità completa** mostra tutte le impostazioni.
-- le quantità di impasto, salsa e condimento in base al numero e alla misura delle pizze;
-- un programma passo per passo, a partire dall'ora del pasto;
-- diversi metodi: poolish, biga, impasto express, diretto lungo, in frigo, lievito madre, in teglia, focaccia, senza glutine;
-- la cottura adatta al tuo forno (pietra, acciaio, teglia);
-- il costo, le calorie, la lista della spesa e i timer;
-- un ricettario da salvare e condividere.
-
-**Sul telefono:** apri il link, poi «Aggiungi alla schermata Home» (Safari su iPhone) o «Installa app» (Chrome su Android). Si apre a schermo intero con la sua icona e funziona anche offline dopo la prima apertura.
-
-**Lingue:** si apre nella lingua del tuo dispositivo (francese, inglese, spagnolo, italiano, portoghese o cinese).
-
-**Privacy:** nessun account, nessun dato inviato. Le tue ricette restano nel tuo browser.
-
----
+- **10 metodi:** poolish, biga, diretto, in frigo, lievito madre, express, ricetta semplice, pizza in teglia, focaccia e senza glutine.
+- **Programma:** ogni passaggio con il suo orario, le quantità da pesare a sinistra e i timer.
+- **💡 Consigli:** metodo, ricetta, farina e supporto di cottura consigliati in base alle tue scelte.
+- **Farine per paese** (Canada, Francia, Spagna, Italia, Stati Uniti, Germania), più le tue farine.
+- **Installare:** su iPhone, Condividi e poi «Aggiungi alla schermata Home»; su Android, menu ⋮ e poi «Installa app». Funziona offline una volta aperta.
+- **Aggiornare:** il pulsante «⟳ Aggiorna» cerca una nuova versione.
+- **Privacy:** nessun dato personale viene raccolto; le tue ricette restano nel browser. GitHub, come hosting, vede l'indirizzo IP dei visitatori.
+- **Licenze:** codice MIT; testi e foto CC BY 4.0, autore Marco Zilveti.
+- **Un problema, un'idea?** Apri una segnalazione nella scheda **Issues**.
 
 ## Português
 
-O Atelier Pizza calcula tudo o que você precisa para fazer uma boa pizza em casa:
+O Atelier Pizza calcula as quantidades da sua massa e monta um cronograma de trás para frente a partir do horário em que você quer servir. Depois você segue as etapas uma a uma, com timers.
 
-- **Modo simples**: 4 perguntas (quantas pizzas, quando comer, seu forno, sua cobertura) e só o essencial: do que você precisa, seu cronograma e o cozimento. O **modo completo** mostra todos os ajustes.
-- as quantidades de massa, molho e cobertura conforme o número e o tamanho das pizzas;
-- um cronograma passo a passo, a partir do horário da refeição;
-- vários métodos: poolish, biga, massa express, direta longa, na geladeira, fermento natural, na forma, focaccia, sem glúten;
-- o cozimento adaptado ao seu forno (pedra, aço, assadeira);
-- o custo, as calorias, a lista de compras e timers;
-- um caderno de receitas para salvar e compartilhar.
-
-**No celular:** abra o link e depois “Adicionar à Tela de Início” (Safari no iPhone) ou “Instalar app” (Chrome no Android). Ele abre em tela cheia com o próprio ícone e funciona sem internet depois de aberto uma vez.
-
-**Idiomas:** abre no idioma do seu aparelho (francês, inglês, espanhol, italiano, português ou chinês).
-
-**Privacidade:** sem conta, nenhum dado enviado. Suas receitas ficam no seu navegador.
-
----
+- **10 métodos:** poolish, biga, direta, na geladeira, fermento natural, expressa, receita simples, pizza na forma, focaccia e sem glúten.
+- **Cronograma:** cada etapa com seu horário, as quantidades a pesar à esquerda e timers.
+- **💡 Dicas:** método, receita, farinha e superfície de cozimento recomendados conforme suas escolhas.
+- **Farinhas por país** (Canadá, França, Espanha, Itália, Estados Unidos, Alemanha), e suas próprias farinhas.
+- **Instalar:** no iPhone, Compartilhar e depois «Adicionar à Tela de Início»; no Android, menu ⋮ e depois «Instalar app». Funciona sem conexão depois de aberto.
+- **Atualizar:** o botão «⟳ Atualizar» procura uma nova versão.
+- **Privacidade:** nenhum dado pessoal é coletado; suas receitas ficam no seu navegador. O GitHub, como hospedagem, vê o endereço IP dos visitantes.
+- **Licenças:** código MIT; textos e fotos CC BY 4.0, autor Marco Zilveti.
+- **Um problema, uma ideia?** Abra uma issue na aba **Issues**.
 
 ## 中文
 
-Atelier Pizza 帮你算好在家做出美味披萨所需的一切：
+Atelier Pizza 根据你想上桌的时间，计算面团用量并倒推出时间表。之后你可以按步骤逐一操作，并使用计时器。
 
-- **简易模式**：回答 4 个问题（做几张披萨、什么时候吃、你的烤箱、你的配料），只显示必要内容：所需材料、时间表和烘烤方法。**完整模式**显示所有设置。
-- 按披萨数量和尺寸计算面团、酱和配料的用量；
-- 从用餐时间倒推出逐步的时间表；
-- 多种方法：波兰种、意式酵头（biga）、快速法、长时间直接法、冷藏发酵、天然酵种、烤盘披萨、佛卡夏、无麸质；
-- 根据你的烤箱安排烘烤（披萨石、烤钢板、烤盘）；
-- 成本、卡路里、购物清单和计时器；
-- 可保存和分享的配方本。
+- **10 种方法：** 波兰种、biga、直接法、冷藏发酵、酵种、快速、简单配方、烤盘披萨、佛卡夏和无麸质。
+- **时间表：** 每一步都有时间，左侧列出要称量的用量，并附计时器。
+- **💡 建议：** 根据你的选择推荐方法、配方、面粉和烘烤底具。
+- **按国家提供面粉**（加拿大、法国、西班牙、意大利、美国、德国），也可以添加你自己的面粉。
+- **安装：** iPhone 上点“分享”，再点“添加到主屏幕”；Android 上点菜单 ⋮，再点“安装应用”。打开过一次后可离线使用。
+- **更新：** “⟳ 更新”按钮会检查是否有新版本。
+- **隐私：** 不收集任何个人数据；你的配方保存在浏览器里。GitHub 作为托管方可以看到访问者的 IP 地址。
+- **许可：** 代码采用 MIT；文字和照片采用 CC BY 4.0，作者 Marco Zilveti。
+- **有问题或想法？** 请在 **Issues** 标签页提交。
 
-**在手机上：**打开链接，然后选择“添加到主屏幕”（iPhone 上的 Safari）或“安装应用”（Android 上的 Chrome）。它会带着自己的图标全屏打开，首次打开后即可离线使用。
+## Deutsch
 
-**语言：**以设备的语言打开（法语、英语、西班牙语、意大利语、葡萄牙语或中文）。
+Atelier Pizza berechnet die Mengen für deinen Teig und erstellt einen Zeitplan rückwärts ab der Uhrzeit, zu der du essen möchtest. Dann folgst du den Schritten einzeln, mit Timern.
 
-**隐私：**无需账号，不发送任何数据。你的配方只保存在你的浏览器中。
-
----
-
-**Problem or idea? / Un problème, une idée ? / ¿Un problema, una idea? / Un problema, un’idea? / Um problema, uma ideia? / 有问题或建议？** [Open an issue](https://github.com/Marcosandreszs/atelier-pizza/issues/new/choose) (free GitHub account needed).
-
-**Author / Auteur / Autor / Autore / Autor / 作者:** Marco Zilveti, developed with Claude (Anthropic).
-**Licenses:** code under the MIT license; texts and photo under CC BY 4.0.
-**Version:** Pizza_MZ014
+- **10 Methoden:** Poolish, Biga, direkt, Kühlschrank, Sauerteig, Express, einfaches Rezept, Blechpizza, Focaccia und glutenfrei.
+- **Zeitplan:** jeder Schritt mit Uhrzeit, links die abzuwiegenden Mengen, dazu Timer.
+- **💡 Tipps:** empfohlene Methode, Rezept, Mehl und Backunterlage passend zu deinen Angaben.
+- **Mehle nach Land** (Kanada, Frankreich, Spanien, Italien, USA, Deutschland), dazu deine eigenen Mehle.
+- **Installieren:** auf dem iPhone „Teilen“, dann „Zum Home-Bildschirm“; auf Android Menü ⋮, dann „App installieren“. Einmal geöffnet, funktioniert sie auch offline.
+- **Aktualisieren:** Die Schaltfläche „⟳ Aktualisieren“ sucht nach einer neuen Version.
+- **Datenschutz:** Es werden keine persönlichen Daten erhoben; deine Rezepte bleiben in deinem Browser. GitHub sieht als Hoster die IP-Adressen der Besucher.
+- **Lizenzen:** Code MIT; Texte und Fotos CC BY 4.0, Autor Marco Zilveti.
+- **Problem oder Idee?** Eröffne ein Issue im Reiter **Issues**.
