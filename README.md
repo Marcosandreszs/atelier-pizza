@@ -4,7 +4,7 @@
 
 👉 **Ouvrir l'appli : https://marcosandreszs.github.io/atelier-pizza/**
 
-Version actuelle : **019** (Pizza_MZ019)
+Version actuelle : **019** (Pizza_MZ019), mise en ligne le 14 décembre 2026
 
 Français · [English](#english) · [Español](#español) · [Italiano](#italiano) · [Português](#português) · [中文](#中文) · [Deutsch](#deutsch) · [日本語](#日本語)
 
